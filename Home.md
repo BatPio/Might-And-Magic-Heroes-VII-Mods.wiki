@@ -1,17 +1,20 @@
 # Scripts Modding Tutorial
 
 ## Needed tools
-Microsoft Visual C++ to compile mod dll.
-Unreal Development Kit (UDK) 2014-02 to compile mod scripts.
+1. Microsoft Visual C++ to compile mod dll.
+1. Unreal Development Kit (UDK) 2014-02 to compile mod scripts.
+1. Extreme Injector
 
 ## Preparing UDK
-Install UDK, directory where you extract UDK is your UDK project.
-Download "HMM7_2.2.1_UDK.zip" from my repository and extract to "Development" subdirectory in your UDK project.
-Edit file "UDKGame\Config\DefaultEngine.ini" in your UDK project. Add to section "[UnrealEd.EditorEngine]" following enteries:
+1. Install UDK, directory where you extract UDK is your UDK project.
+1. Download "HMM7_2.2.1_UDK.zip" from my repository and extract to "Development" subdirectory in your UDK project.
+1. Edit file "UDKGame\Config\DefaultEngine.ini" in your UDK project. Add to section "[UnrealEd.EditorEngine]" following enteries:
+```
 +EditPackages=MMH7Engine
 +EditPackages=MMH7GameStub
 +EditPackages=MMH7Game
-Now You can recomile script using "UnrealFrontend". Don't copy them to your game. 
+```
+1. You can try to recomile script using "UnrealFrontend". Don't copy them to your game. Now You are ready compile mod.
 
 ## Installing Mod
 1. Copy dll
