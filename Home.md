@@ -14,13 +14,9 @@
 +EditPackages=MMH7GameStub
 +EditPackages=MMH7Game
 ```
-1. You can try to recomile script using "UnrealFrontend". Don't copy them to your game. Now You are ready compile mod.
-
-## Installing Mod
-1. Copy dll
-2. Copy mod u 
+1. You can try to recompile script using "UnrealFrontend". Now have project configured to compile mods. Don't copy recompiled packages to your game, they will not work because they use native functions.
 
 ## Running Mod
 1. Run Game
-2. Wait until Main Menu appears
-3. Inject mod dll
+1. Wait until Main Menu appears
+1. Inject mod dll using Extreme `Injector`
