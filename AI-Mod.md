@@ -12,7 +12,7 @@ Currently MMH7AIMod is proof of concept of possibility to modding AI scripts. It
 * AIModH7AiCombatMap - copy of H7AiCombatMap.
 * AIModH7AiAdventureMap.uc - modified copy of H7AiAdventureMap
 
-## Simple AI mod example
+## Simple/Dumb AI mod example
 Let's make simple mod that change behaviour of scripts. 
 
 1. First copy H7AiSensorGoodTimeToWait.uc from MMH7Game to MMH7AIMod
