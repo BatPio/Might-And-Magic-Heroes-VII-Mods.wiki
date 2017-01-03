@@ -4,7 +4,7 @@ Engine of Might & Magic® Heroes 7 is Unreal Engine, much of game logic is writt
 ## Needed tools
 1. Microsoft Visual C++ to compile mod dll.
 1. Unreal Development Kit (UDK) 2014-02 to compile mod scripts.
-1. Extreme Injector
+1. Extreme Injector [download](http://www.extremeinjector.com)
 
 ## Preparing UDK
 1. Install UDK, directory where you extract UDK is your UDK project.
@@ -16,3 +16,4 @@ Engine of Might & Magic® Heroes 7 is Unreal Engine, much of game logic is writt
 +EditPackages=MMH7Game
 ```
 1. You can try to recompile script using "UnrealFrontend". Now have project configured to compile mods. Don't copy recompiled packages to your game, they will not work because they use native functions.
+1. Try write Your own mod [[your mod|AI-Mod]] :)
