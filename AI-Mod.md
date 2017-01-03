@@ -6,14 +6,22 @@ Most of AI script files does not use native function, it's mean that they could 
 1. Edit file `[UDK Project]\UDKGame\Config\DefaultEngine.ini` in your UDK project. Add to section `[UnrealEd.EditorEngine]` entry ```+EditPackages=MMH7AIMod```
 
 ## MMH7AIMod Classes
-Currently MMH7AIMod is proof of concept of possibility to modding AI scripts. It consist few classes that make possible to inject Your own AI classes into game.
-* AIModObjectsBuilder - creates Combat AI 
+Currently MMH7AIMod is proof of concept of possibility to modding AI scripts. It consist few classes that make possible to inject Your AI classes into game. These files shoud not change anything in scripts behaviour.
+* AIModObjectsBuilder - creates Combat AI and AI Sensors
 * AIModAdventureAiBuilder.uc - modified copy of H7AdventureController, it's used to inject AIModH7AiAdventureMap into game. Don't modify this class, it's only used method is InitAdventureAI.
 * AIModH7AiCombatMap - copy of H7AiCombatMap.
-* AIModH7AiAdventureMap.uc - modified copy of H7AiAdventureMap.uc.
+* AIModH7AiAdventureMap.uc - modified copy of H7AiAdventureMap
 
 ## Simple AI mod example
-[TODO]
+Let's make simple mod that change behaviour of scripts. 
+
+1. First copy H7AiSensorGoodTimeToWait.uc from MMH7Game to MMH7AIMod
+1. Rename file and class inside to MyH7AiSensorGoodTimeToWait.
+1. Open file MyH7AiSensorGoodTimeToWait.uc and change implementation of IsGoodTimeToWait method to `return true;'
+1. Open file AIModObjectsBuilder and change `mSensors.InsertItem(ACS_GoodTimeToWait, new class 'H7AiSensorGoodTimeToWait' );` to `mSensors.InsertItem(ACS_GoodTimeToWait, new class 'MyH7AiSensorGoodTimeToWait' );
+1. Install and run game with mod.
+
+Now enemy creature will always start their round from waiting.
 
 ## Installing mod
 1. Recompile script using `UnrealFrontend`.
