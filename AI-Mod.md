@@ -30,4 +30,4 @@ Now enemy creature will always start their round from waiting.
 
 ## Running mod
 1. Run game and wait until main menu appears.
-2. Inject mod dll "MMH7ScriptsMod.dll" using "Extreme Injector". "MMH7ScriptsMod.dll" You can get by compilig subproject "MMH7ScriptsMod" or [here](https://github.com/BatPio/Might-And-Magic-Heroes-VII-Mods/releases)
+2. Inject mod dll "MMH7ScriptsMod.dll" using "Extreme Injector". You can get "MMH7ScriptsMod.dll" by compiling sub-project "MMH7ScriptsMod" or [here](https://github.com/BatPio/Might-And-Magic-Heroes-VII-Mods/releases)
