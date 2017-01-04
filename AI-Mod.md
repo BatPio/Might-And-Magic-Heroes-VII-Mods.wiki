@@ -18,7 +18,7 @@ Let's make simple mod that changes behavior of scripts.
 1. First copy "H7AiSensorGoodTimeToWait.uc" from "MMH7Game" to "MMH7AIMod"
 1. Rename file and class inside to "MyH7AiSensorGoodTimeToWait".
 1. Open file "MyH7AiSensorGoodTimeToWait.uc" and change implementation of "IsGoodTimeToWait" method to `return true;'
-1. Open file "AIModObjectsBuilder.uc" and change `mSensors.InsertItem(ACS_GoodTimeToWait, new class 'H7AiSensorGoodTimeToWait' );` to `mSensors.InsertItem(ACS_GoodTimeToWait, new class 'MyH7AiSensorGoodTimeToWait' );
+1. Open file "AIModObjectsBuilder.uc" and change `mSensors.InsertItem(ACS_GoodTimeToWait, new class 'H7AiSensorGoodTimeToWait' );` to `mSensors.InsertItem(ACS_GoodTimeToWait, new class 'MyH7AiSensorGoodTimeToWait' );`
 1. Install and run game with mod.
 
 Now enemy creature will always start their round from waiting.
